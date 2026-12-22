@@ -82,7 +82,7 @@ function mountLayout() {
           </ul>
         </div>
         <div>
-          <h3>Say hello</h3>
+          <h3>Contact Us!</h3>
           <p><a href="${SHOP.phoneHref}">${SHOP.phone}</a></p>
           <p><a href="mailto:${SHOP.email}">${SHOP.email}</a></p>
         </div>
