@@ -296,7 +296,7 @@ Navbar
 
   .nav-link {
     padding: 0 0;
-    margin-right: 0.7rem;
+    margin-right: 1.15rem;
   }
 
   .nav-link:hover {
@@ -1683,7 +1683,7 @@ body:not(:has(.hero)) {
   }
 
   .nav-link {
-    margin-right: 0.55rem;
+    margin-right: 1.15rem;
   }
 
   .cart-link {
