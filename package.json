@@ -1,0 +1,7 @@
+{
+  "name": "pet-plus",
+  "private": true,
+  "engines": {
+    "node": "26.x"
+  }
+}
