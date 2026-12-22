@@ -114,7 +114,7 @@
           <p>
             Premium Pet Products for Fun, Health, and Unforgettable Memories!
           </p>
-          <a href="products.html" class="btn hero-btn">Show Now</a>
+          <a href="products.html" class="btn hero-btn">Shop Now</a>
         </div>
       </div>
 
@@ -140,7 +140,7 @@
         <article class="about-info">
           <h3>Snout and About</h3>
           <p>
-            At Pets Plus, we’re passionate about pets and provide top-quality
+            At Pet Plus, we’re passionate about pets and provide top-quality
             products to ensure your little friends are happy and healthy.
           </p>
           <p>
@@ -174,6 +174,7 @@
               personalized items that perfectly match your pet’s personality and
               style
             </p>
+            <a href="contact.html" class="btn">request this</a>
           </div>
         </article>
         <!-- end of single service -->
@@ -188,6 +189,7 @@
               Our subscription boxes deliver curated toys, treats, and
               essentials monthly, ensuring your pet’s delight and enrichment
             </p>
+            <a href="contact.html" class="btn">request this</a>
           </div>
         </article>
         <!-- end of single service -->
@@ -202,6 +204,7 @@
               Our virtual training classes offer expert guidance from home,
               helping you and your pet build strong, lasting bonds
             </p>
+            <a href="contact.html" class="btn">request this</a>
           </div>
         </article>
         <!-- end of single service -->
@@ -231,7 +234,7 @@
           <!-- product info -->
           <div class="product-info">
             <div class="product-title">
-              <h4>Yarn Ball</h4>
+              <h4><a href="product.html?id=yarn-ball">Yarn Ball</a></h4>
               <p>In Stock</p>
             </div>
             <p>
@@ -263,7 +266,7 @@
           <!-- product info -->
           <div class="product-info">
             <div class="product-title">
-              <h4>Vitamin-packed Dog Food</h4>
+              <h4><a href="product.html?id=dog-food">Vitamin-packed Dog Food</a></h4>
               <p>In Stock</p>
             </div>
             <p>
@@ -296,7 +299,7 @@
           <!-- product info -->
           <div class="product-info">
             <div class="product-title">
-              <h4>Large Aquarium Tank</h4>
+              <h4><a href="product.html?id=large-aquarium">Large Aquarium Tank</a></h4>
               <p>In Stock</p>
             </div>
             <p>
@@ -329,7 +332,7 @@
           <!-- product info -->
           <div class="product-info">
             <div class="product-title">
-              <h4>Hamster Cage</h4>
+              <h4><a href="product.html?id=hamster-cage">Hamster Cage</a></h4>
               <p>Only 4 Left</p>
             </div>
             <p>
@@ -366,6 +369,8 @@
         <!-- contact form -->
         <form
           class="contact-form"
+          data-inquiry
+          data-topic="Newsletter signup"
           action="https://formspree.io/f/xkgweolk"
           method="POST"
         >
@@ -374,7 +379,9 @@
             name="email"
             class="form-control"
             placeholder="your email"
+            required
           />
+          <input type="hidden" name="topic" value="Newsletter signup" />
           <button type="submit" class="btn-submit">submit</button>
         </form>
       </div>
@@ -552,6 +559,10 @@
       </p>
     </footer>
     <!-- js -->
+    <script src="./js/products.js"></script>
+    <script src="./js/store.js"></script>
+    <script src="./js/layout.js"></script>
+    <script src="./js/inquiry.js"></script>
     <script src="./js/app.js"></script>
     <script src="./js/heart.js"></script>
   </body>

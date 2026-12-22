@@ -94,11 +94,13 @@ const menu = [
 const sectionCenter = document.querySelector(".menu-center");
 const container = document.querySelector(".btn-container");
 
-// Load items
-window.addEventListener("DOMContentLoaded", function () {
-  displayMenuItems(menu);
-  displayMenuButtons(menu);
-});
+// Load items only on a page that still uses this list.
+if (sectionCenter && container && !sectionCenter.hasAttribute("data-shop")) {
+  window.addEventListener("DOMContentLoaded", function () {
+    displayMenuItems(menu);
+    displayMenuButtons(menu);
+  });
+}
 
 function displayMenuItems(menuItems) {
   let displayMenu = menuItems.map(function (item) {
@@ -160,18 +162,20 @@ function displayMenuButtons() {
 
 // ********** set date ************
 // select span
-const date = (document.getElementById(
-  "date"
-).innerHTML = new Date().getFullYear());
+const dateEl = document.getElementById("date");
+if (dateEl && !dateEl.textContent) {
+  dateEl.textContent = new Date().getFullYear();
+}
 
 // ********** nav toggle ************
-// select button and links
 const navBtn = document.getElementById("nav-toggle");
 const links = document.getElementById("nav-links");
-// add event listener
-navBtn.addEventListener("click", () => {
-  links.classList.toggle("show-links");
-});
+if (navBtn && links && !navBtn.dataset.bound) {
+  navBtn.dataset.bound = "1";
+  navBtn.addEventListener("click", () => {
+    links.classList.toggle("show-links");
+  });
+}
 
 // // ********** smooth scroll ************
 // // select links

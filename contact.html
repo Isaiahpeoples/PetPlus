@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PET+ | Contact</title>
+    <link rel="shortcut icon" href="./images/test.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./fontawesome-free-5.12.1-web/css/all.min.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body style="background: var(--clr-grey-10)">
+    <header><nav class="navbar"></nav></header>
+    <main class="contact-layout">
+      <form class="stack-card inquiry-form" data-inquiry>
+        <h1>Contact Pet Plus</h1>
+        <p>Questions about an order, a custom collar, a monthly box, or a training session all come through here.</p>
+        <label>Name<input name="name" required autocomplete="name" /></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" /></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" /></label>
+        <label>
+          Topic
+          <select name="topic">
+            <option>General question</option>
+            <option>Custom accessory</option>
+            <option>Subscription box</option>
+            <option>Virtual training</option>
+            <option>Order help</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <aside class="summary-card">
+        <h2>The shop</h2>
+        <p>418 W Olive Ave<br />Burbank, CA 91502</p>
+        <p>Monday–Saturday, 9 AM – 7 PM<br />Sunday, 10 AM – 4 PM</p>
+        <p><a href="tel:+18185550164">(818) 555-0164</a></p>
+        <p><a href="mailto:petplus@outlook.com">petplus@outlook.com</a></p>
+      </aside>
+    </main>
+    <footer class="section footer"></footer>
+    <script src="./js/products.js"></script>
+    <script src="./js/store.js"></script>
+    <script src="./js/layout.js"></script>
+    <script src="./js/inquiry.js"></script>
+  </body>
+</html>
