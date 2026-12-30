@@ -29,7 +29,7 @@ Pet Plus is a pet products shop built with vanilla HTML, CSS, and JavaScript. Th
 ## 📸 Project Screenshot
 
 <div align="center">
-<img src="https://online-project-images.s3.us-east-2.amazonaws.com/petplus/Treat+Haven-2.png"  height="85%" width="85%" alt="Pet Plus homepage"/>
+<img src="https://online-project-images.s3.us-east-2.amazonaws.com/petplus/petplus.png"  height="85%" width="85%" alt="Pet Plus homepage"/>
 </div>
 
 <p align="center">
